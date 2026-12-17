@@ -1,5 +1,7 @@
 # OLKOT for agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-asyabodrova-droid-olkot-ec52a2eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-asyabodrova-droid-olkot-ec52a2eb)
+
 Find an API for a task, check the requirements for a specific route, and read selected sections of approved documentation. Connect directly to [OLKOT](https://olkot.com/api) with Streamable HTTP. No OLKOT account, API key or local installation is required.
 
 [Repository](https://github.com/asyabodrova-droid/olkot) · [OpenAPI](https://olkot.com/openapi.json) · [Approved documents](https://olkot.com/docs) · [Agent instructions](SKILL.md)
